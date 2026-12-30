@@ -1,5 +1,5 @@
 <p>
-<img src="assets/banner.svg" alt="Tessema Binyam-Bayou, software engineer. Core banking, payments and real-time messaging." width="828">
+<img src="assets/banner.svg" alt="Tessema Binyam-Bayou, software engineer. Core banking, payments and real-time messaging. Diagram: web, mobile and portals connect to a core in Go, Java, ASP.NET, PHP and Node.js, backed by PostgreSQL, NATS and Vault." width="828">
 </p>
 
 I build systems end to end: Go services on PostgreSQL, with React, Next.js and React Native apps on top. Most of my work is in banking, payments and communication, built for how people work and pay in Ethiopia.
